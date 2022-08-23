@@ -9,7 +9,7 @@ Lecture slides:
 
 ### January 12: Download and install software and resources needed for class.
 
-[Let's get our gear set up](https://github.com/boulderrinnlab/CLASS_2022/wiki/Resources-to-install-for-class)
+[Let's get our gear set up](https://github.com/boulderrinnlab/CLASS_2023/wiki/Resources-to-install-for-class)
 
 
 Class discussion of student current projects, learning goals and objectives.
