@@ -1,4 +1,4 @@
-### January 17: Class Overview and resources.
+### January 18: Class Overview and resources.
 
 Course Introduction, overview and inquiry based objectives:
 
@@ -7,10 +7,10 @@ Course Introduction, overview and inquiry based objectives:
 
 
 Lecture slides:
-[Introduction lecture slides](https://www.dropbox.com/s/uid57btusow626h/Lecture_1_overview.pdf?dl=0)
+[Introduction lecture slides](https://www.dropbox.com/s/lf9jytjx0ye86yi/Introduction_lecture.key?dl=0)
 
 
-### January 12: Download and install software and resources needed for class.
+### January 20: Download and install software and resources needed for class.
 
 [Let's get our gear set up](https://github.com/boulderrinnlab/CLASS_2023/wiki/Resources-to-install-for-class)
 
@@ -18,31 +18,20 @@ Lecture slides:
 Class discussion of student current projects, learning goals and objectives.
 
 
+### January 23: BASH_1
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/01_bash/01_bashing_around.Rmd)
 
-### January 14: Encode history and access
-[Encode Historical overview Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
-
-[Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
-
-Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
+[Class Video](https://youtu.be/Hotf471yYVE)
 
 
-Please read these papers for January 19th class.
+### January 25: BASH_2
 
-[ENCODE 3](https://www.nature.com/articles/s41586-020-2493-4)
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/01_bash/02_more_advanced_functions.Rmd)
 
-[CLASS paper](https://journals.plos.org/plosone/article/peerReview?id=10.1371/journal.pone.0237055)
-
-### January 17: No class MLK day
-
-### January 19: ENCODE / Class paper Journal club
-
-[ENCODE 3](https://www.nature.com/articles/s41586-020-2493-4)
-
-[CLASS paper](https://journals.plos.org/plosone/article/peerReview?id=10.1371/journal.pone.0237055)
+[Class Video](https://youtu.be/-gwlTIZ2p9k)
 
 
-### January 21: Welcome to FIJI lecture by Matt
+### January 27: Getting settled into our server: FIJI
 
 [Example-filled Git repo](https://biof-git.colorado.edu/jode5573/fiji-examples) 
 
@@ -51,14 +40,25 @@ Please read these papers for January 19th class.
 [Fiji tutorials and videos](https://bit.colorado.edu/biofrontiers-computing/workshops/)
 
 
-### January 24 #!bin_bash_in_data
-[Video run through of 01_bash_in_data](https://youtu.be/0dJ5VU00tiQ)
-** not perfectly synced but gets the same concepts across
+### January 30: Connecting to our GIThub
 
--*- [01_bash_in_data.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/01_bashing_data.Rmd)
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/02_getting_git/01_connecting_to_github.Rmd)
+
+[Class Video](https://youtu.be/dTlz2sJgv1A)
 
 
-### January 26: Downloading data from the internet
+
+### February 1: What kinda data are we going to analyze? Intro to ChIPseq
+
+[Class slides]( )
+
+[ChIP paper for journal club]( )
+
+### February 3: Flowing forward with Nextflow
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/03_Nextflow/01_installing_nextflow.Rmd)
+
+[Class Video](https://youtu.be/lAjQQSpNdN0)
 
 
 -*- [02_downloading_data](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/02_downloading_data.Rmd)
