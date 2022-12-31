@@ -1,7 +1,9 @@
-### January 10: Class Overview and resources.
+### January 17: Class Overview and resources.
 
 Course Introduction, overview and inquiry based objectives:
-[Introduction lecture Video](https://youtu.be/c8oD-jXWl8g)
+[Introduction lecture Video](https://www.youtube.com/watch?v=NGK0SMB2uBk)
+
+
 
 Lecture slides:
 [Introduction lecture slides](https://www.lncrna.io/bchm-5631-lectures-info)
