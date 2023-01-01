@@ -188,15 +188,3 @@ Class discussion of student current projects, learning goals and objectives.
 
 
 
-R analysis of our ChIP data
-
-[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/04_R_basics/02_R_basics.Rmd)
-
-[Class Video](https://youtu.be/4a2xmLhMHmA)
-
-
-
-
-
-
-
