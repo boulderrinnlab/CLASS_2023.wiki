@@ -165,6 +165,101 @@ Class discussion of student current projects, learning goals and objectives.
 
 [Class Video](https://youtu.be/PWYfKUw3Xyw)
 
+### March 15: Clustering data by similarity
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/03_clustering/03_clustering.Rmd)
+
+[Class Video](https://youtu.be/MH92yILbbuo)
+
+### March 15: MetaPlots I
+
+#### Introduction to MetaPlots
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/00_consensus_peaks/00_create_consensus_peaks.Rmd)
+
+[Class Video](https://youtu.be/AObSCXMutLk)
+
+#### MetaPlots I
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/04_metaplots/01_metaplots.Rmd)
+
+[Class Video](https://youtu.be/MQnvp8C3si8)
+
+
+### March 17: MetaPlots II
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/04_metaplots/02_metaplots2.Rmd)
+
+
+[Class Video](https://youtu.be/8opQQQfAShU)
+
+### March 20: Class Group Presentations
+
+### March 22: RNAseq I (ENCODE API to Data Download)
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/05_RNAseq/00_RNAseq_download_NF_core_pipeline/01_ENCODE_API_download.Rmd)
+
+[Class Video](https://youtu.be/4qO4UsxQp8s)
+
+### March 24: RNAseq (Design file for analysis)
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/05_RNAseq/00_RNAseq_download_NF_core_pipeline/02_design_file.Rmd)
+
+[Class Video](https://youtu.be/rAw0jIYfuMw)
+
+#### RNAseq (Running our NF_CORE RNAseq pipeline)
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/05_RNAseq/00_RNAseq_download_NF_core_pipeline/00_NF_CORE_RNAseq_Pipeline_run/00_run_NF_CORE_RNAseq_pipeline.Rmd)
+
+[Class Video](https://youtu.be/vUcO0lDwM2I)
+
+### March 25-31 Spring Break
+
+### April 3: Deseq I
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/05_RNAseq/01_differential_expression/01_DESEQ_counts.Rmd)
+
+[Class Video](https://youtu.be/czZoz4JUWdE)
+
+### April 5: Deseq II (2 way comparisons)
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/05_RNAseq/01_differential_expression/02_DESEQ_differential_expression.Rmd)
+
+[Class Video](https://youtu.be/fwcuRmVWpOM)
+
+### April 7: Deseq II (Multi way comparisons)
+
+[CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/05_RNAseq/01_differential_expression/03_DESEQ_diff_all_conditions.Rmd)
+
+[Class Video](https://youtu.be/nDwnxMzd65E)
+
+### April 10: Binding Versus Expression
+
+### April 12-28: Going global (Choose your own analyses!)
+
+### April 28: Class presentations
+
+### May 1-3: Clean up and archive
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
