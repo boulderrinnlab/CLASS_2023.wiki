@@ -101,59 +101,66 @@ Class discussion of student current projects, learning goals and objectives.
 
 [Class Video](https://youtu.be/4a2xmLhMHmA)
 
-### February 20: Group ChIPseq Presentations
-
-
-### February 22: Analyzing data with Iranges
+### February 20: Analyzing data with Iranges
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/04_R_basics/03_Iranges.Rmd)
 
 [Class Video](https://youtu.be/dLsABFsKgT0)
 
-### February 24: Genomic Ranges (GRanges) of our genome
+### February 22: Genomic Ranges (GRanges) of our genome
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/04_R_basics/04_Genomic_ranges_of_our_data.Rmd)
 
 [Class Video](https://youtu.be/jhOmejP6cNQ)
 
-### February 27: Find overlaps between ChIP-peaks and genomic features
+### Find overlaps between ChIP-peaks and genomic features
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/04_R_basics/05_Genome_annotation_Granges.Rmd)
 
 [Class Video](https://youtu.be/l1AcyUdNCDc)
 
-### February 27: Find overlaps between ChIP-peaks and genomic features
+### February 24: 
+
+Find overlaps between ChIP-peaks and genomic features
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/04_R_basics/06_overlapping_peaks_to_genome_features.Rmd)
 
 [Class Video](https://youtu.be/g_0Ylw-iHQ4)
 
-### March 1: Creating Custom Functions (I)
+### February 27: Working groups
+
+### March 1: Regroup on analyses - working groups
+
+### March 3: Lab meeting on group chipseq analyses
+
+
+### March 6: Creating Custom Functions (I)
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/04_R_basics/07_functions_1.Rmd)
 
 [Class Video](https://youtu.be/56ZI6htKFns)
 
-### March 3: Creating Custom Functions (II)
+### March 8: Creating Custom Functions (II)
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/04_R_basics/08_functions_2.Rmd)
 
 [Class Video](https://youtu.be/f0_e1LUzwX4)
 
-### March 6: Final Consensus Peaks of our data
+
+### March 10: Final Consensus Peaks of our data
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/00_consensus_peaks/00_create_consensus_peaks.Rmd)
 
 [Class Video](https://youtu.be/BPHQAMAh5GE)
 
 
-### March 8: Our peak features
+### March 13: Our peak features
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/01_peak_features/01_peak_features.Rmd)
 
 [Class Video](https://youtu.be/OhVcBOov2Go)
 
-### March 10: Plotting ouR Data (I)
+### March 15: Plotting ouR Data (I)
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/02_plotting/01_plotting_1.Rmd)
 
@@ -171,7 +178,7 @@ Class discussion of student current projects, learning goals and objectives.
 
 [Class Video](https://youtu.be/MH92yILbbuo)
 
-### March 15: MetaPlots I
+### March 17: MetaPlots I
 
 #### Introduction to MetaPlots
 
@@ -186,16 +193,15 @@ Class discussion of student current projects, learning goals and objectives.
 [Class Video](https://youtu.be/MQnvp8C3si8)
 
 
-### March 17: MetaPlots II
+### March 20: MetaPlots II
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/04_metaplots/02_metaplots2.Rmd)
 
-
 [Class Video](https://youtu.be/8opQQQfAShU)
 
-### March 20: Class Group Presentations
+### March 22: RNAseq journal club
 
-### March 22: RNAseq I (ENCODE API to Data Download)
+### March 24: RNAseq I (ENCODE API to Data Download)
 
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/05_RNAseq/00_RNAseq_download_NF_core_pipeline/01_ENCODE_API_download.Rmd)
 
