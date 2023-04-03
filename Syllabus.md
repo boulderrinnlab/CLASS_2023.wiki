@@ -182,6 +182,8 @@ Find overlaps between ChIP-peaks and genomic features
 
 #### Introduction to MetaPlots
 
+[Meta Plot Introduction Slides](https://www.dropbox.com/s/plgce8rtpzvu2jy/TSS%20Metaplot.key?dl=0)
+
 [CODE](https://github.com/boulderrinnlab/CLASS_2023/blob/master/CLASSES/05_R_analyses/00_consensus_peaks/00_create_consensus_peaks.Rmd)
 
 [Class Video](https://youtu.be/AObSCXMutLk)
